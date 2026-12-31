@@ -1,4 +1,3 @@
-
 import { readFileSync, writeFileSync } from "node:fs";
 
 const targetVersion = process.env.npm_package_version;
