@@ -10,7 +10,7 @@
 		"dev": "node esbuild.config.mjs",
 		"build": "npm run typecheck && node esbuild.config.mjs production",
 		"install:vault": "node scripts/install-plugin.mjs",
-		"lint": "eslint src scripts ./*.mjs --ext .ts,.mjs --ignore-pattern main.js --ignore-pattern main.js.map --ignore-pattern dist",
+		"lint": "eslint src scripts ./*.mjs",
 		"typecheck": "tsc --noEmit --skipLibCheck",
 		"test": "vitest run",
 		"check": "npm run lint && npm run typecheck && npm run test && npm run build",
